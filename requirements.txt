@@ -1,0 +1,3 @@
+# Python 3.12+
+# Backend runtime dependencies for PoE 2 Trade Companion.
+requests>=2.32.3,<3.0.0
